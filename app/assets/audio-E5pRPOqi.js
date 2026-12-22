@@ -1,4 +1,4 @@
-import{c as dc}from"./index-C2xT5Gzq.js";/*!
+import{c as dc}from"./index-CsNPT-GA.js";/*!
  * Copyright (c) 2026-present, Vanilagy and contributors
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
