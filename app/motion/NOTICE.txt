@@ -1,0 +1,7 @@
+TONGLUAN Recap — Motion library
+
+hf/  — HyperFrames registry by HeyGen, Apache License 2.0 (hf/LICENSE.txt), https://github.com/heygen-com/hyperframes
+       Files copied unchanged except: CDN URLs → local copies, Google Fonts → local fontsource files, a runtime shim script.
+ui/  — uiverse.io Galaxy, MIT License (ui/LICENSE.txt), https://github.com/uiverse-io/galaxy
+vendor/ — GSAP (Standard 'no charge' license), three.js / d3 / topojson / lottie-web (see each LICENSE)
+fonts/ — fontsource copies of Google Fonts (SIL OFL 1.1 / Apache 2.0, see *.LICENSE.txt)

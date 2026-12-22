@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" width="960" height="224" role="img" aria-label="TONGLUAN">
+  <title>TONGLUAN • Final Take</title>
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFD68A"/><stop offset=".56" stop-color="#FF923D"/><stop offset="1" stop-color="#FF5435"/>
+    </linearGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2=".45">
+      <stop stop-color="#FF603A"/><stop offset="1" stop-color="#FFB45A"/>
+    </linearGradient>
+  </defs>
+  <g id="symbol">
+    <path fill="url(#sun)" d="M18 31H210L181 76H131L63 186H12L80 76H18Z"/>
+    <path fill="url(#ember)" d="M144 88L207 131L94 186Z"/>
+    <path fill="#FFF2D9" d="M144 88L165 102L94 186Z"/>
+  </g>
+  <g id="wordmark" fill="#FAF7F1" stroke="#15141C" stroke-width="2.5" stroke-linejoin="round" fill-rule="evenodd">
+    <path d="M240 69H320V90H292V155H268V90H240Z"/>
+    <path d="M369 67C430 67 430 157 369 157S308 67 369 67ZM369 89C341 89 341 135 369 135S397 89 369 89Z"/>
+    <path d="M424 69H446L482 115V69H505V155H484L447 108V155H424Z"/>
+    <path d="M599 83L584 99C566 80 537 90 539 113Q541 141 574 133V122H556V105H597V145Q582 157 560 157C498 157 501 67 561 67Q584 67 599 83Z"/>
+    <path d="M608 69H633V134H674V155H608Z"/>
+    <path d="M680 69H705V119Q705 135 721 135Q737 135 737 119V69H762V119Q762 157 721 157Q680 157 680 119Z"/>
+    <path d="M763 155L799 69H824L860 155H834L828 139H794L788 155ZM801 121H821L811 95Z"/>
+    <path d="M865 69H887L923 115V69H946V155H925L888 108V155H865Z"/>
+  </g>
+</svg>

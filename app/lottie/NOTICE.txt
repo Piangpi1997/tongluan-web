@@ -1,0 +1,4 @@
+TONGLUAN Recap — Lottie stickers
+
+heart-beat, star-burst, arrow-bounce, check-done: original animations made for this app, CC0-1.0 (public domain dedication).
+Played with lottie-web (MIT), vendored under /motion/vendor/lottie-web@5.12.2.
