@@ -28,7 +28,8 @@
     <div class="say">
       <h1><span class="my"><i>Movie recap ကို</i> <i>ဖုန်းထဲမှာပဲ</i> <i>အစအဆုံး လုပ်ပါ</i></span><span class="en">Make a whole movie recap on your phone</span></h1>
       <p><span class="my">စာတန်းထိုး၊ ဘာသာပြန်၊ အသံထည့်၊ ဖြတ်ညှပ်ပြီး MP4 ထုတ်ပါ။ Browser ထဲမှာ တန်းသုံးလို့ရပါတယ်။</span><span class="en">Add captions, translate, add a voice, cut, and save the MP4. It runs in your browser.</span></p>
-      <a class="go" href="./app/"><span class="my">App ဖွင့်မယ်</span><span class="en">Open the app</span></a>
+      <div class="acts"><a class="go" href="./app/"><span class="my">App ဖွင့်မယ်</span><span class="en">Open the app</span></a>
+      <a class="get not-ios" data-apk hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg><span><span class="my">Android APK ဒေါင်းမယ်</span><span class="en">Download for Android</span><small></small></span></a></div>
     </div>
     <div class="studio" id="studio" aria-label="Demo">
       <div class="stage"><div class="screen" id="screen"><svg id="film" aria-hidden="true"></svg><div id="mask" aria-hidden="true" hidden></div><p id="cap"><span></span></p></div></div>
@@ -97,6 +98,15 @@
         <li><span class="my">Share ခလုတ်ကို နှိပ်ပါ။</span><span class="en">Tap the Share button.</span></li>
         <li><span class="my">“Add to Home Screen” ကို ရွေးပြီး Add နှိပ်ပါ။</span><span class="en">Choose “Add to Home Screen”, then tap Add.</span></li>
       </ol>
+      <div data-dev="and" data-apk-box hidden>
+        <a class="get" data-apk hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg><span><span class="my">Android APK ဒေါင်းမယ်</span><span class="en">Download for Android</span><small></small></span></a>
+        <ol>
+          <li><span class="my">ဒေါင်းပြီးသား ဖိုင်ကို ဖွင့်ပါ။</span><span class="en">Open the downloaded file.</span></li>
+          <li><span class="my">ဖုန်းက မေးရင် ဒီ browser ကနေ app ထည့်ခွင့် ပေးပါ။</span><span class="en">If your phone asks, allow this browser to install apps.</span></li>
+          <li><span class="my">Install နှိပ်ပါ။ App ဟောင်း ရှိရင် မဖျက်ဘဲ အပေါ်ကနေ ထပ်ထည့်ပါ။ Project တွေ ကျန်ပါမယ်။</span><span class="en">Tap Install. If you have an older version, install over it without deleting it, and your projects stay.</span></li>
+        </ol>
+        <h3><span class="my">Browser ထဲမှာပဲ သုံးချင်ရင်</span><span class="en">Or keep using the browser</span></h3>
+      </div>
       <ol data-dev="and">
         <li><span class="my">ဒီစာမျက်နှာကို Chrome နဲ့ ဖွင့်ပြီး “App ဖွင့်မယ်” ကို နှိပ်ပါ။</span><span class="en">Open this page in Chrome and tap “Open the app”.</span></li>
         <li><span class="my">ညာဘက်အပေါ်က အစက် ၃ စက်ကို နှိပ်ပါ။</span><span class="en">Tap the three dots at the top right.</span></li>

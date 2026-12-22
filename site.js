@@ -32,9 +32,17 @@
   // the page's language: both names are shown and the one in use is filled
   const setLang = (v, keep) => { root.dataset.lang = root.lang = v; press($('lang'), v); if (keep) try { localStorage.setItem('tl_site_lang', v); } catch (e) { /* private window */ } };
   $('lang').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) setLang(b.dataset.v, true); });
-  const setDev = (v) => { press($('dev'), v); d.querySelectorAll('[data-dev]').forEach((o) => { o.hidden = o.dataset.dev !== v; }); };
+  let apk = null, dev = '';
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
+  const setDev = (v) => { dev = v; press($('dev'), v); d.querySelectorAll('[data-dev]').forEach((o) => { o.hidden = o.dataset.dev !== v || ('apkBox' in o.dataset && !apk); }); };
   $('dev').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) setDev(b.dataset.v); });
-  setDev(/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(navigator.userAgent) ? 'and' : 'pc');
+  setDev(ios ? 'ios' : /Android/.test(navigator.userAgent) ? 'and' : 'pc');
+  // the Android button appears once the newest release on GitHub really holds an APK, and always points at that file
+  fetch('https://api.github.com/repos/Piangpi1997/tongluan-web/releases/latest', { headers: { accept: 'application/vnd.github+json' } }).then((r) => (r.ok ? r.json() : null)).then((r) => {
+    const a = r && (r.assets || []).find((x) => /\.apk$/i.test(x.name) && x.state === 'uploaded' && x.browser_download_url.startsWith('https://github.com/Piangpi1997/tongluan-web/releases/download/')); if (!a) return;
+    apk = a; const v = (/(\d+(?:\.\d+)+)/.exec(a.name) || /(\d+(?:\.\d+)+)/.exec(r.tag_name) || [])[1];
+    d.querySelectorAll('[data-apk]').forEach((b) => { b.href = a.browser_download_url; b.querySelector('small').textContent = `${v ? v + ', ' : ''}${Math.round(a.size / 1048576)} MB`; b.hidden = ios && b.classList.contains('not-ios'); }); setDev(dev);
+  }).catch(() => { /* offline or busy: the browser app is still there */ });
   // the dot on the keyframe curve
   const path = $('kpath'), dot = $('kdot'), long = path.getTotalLength(); let kd = false; const put = (k) => { const p = path.getPointAtLength(long * k); dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y); }; put(0.62);
   const kt = (n) => { if (!kd) return; const c = (n / 3200) % 1.25, k = Math.min(1, c); put(k * k * (3 - 2 * k)); requestAnimationFrame(kt); };
