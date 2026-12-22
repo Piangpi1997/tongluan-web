@@ -10,93 +10,118 @@
 <meta property="og:image" content="https://piangpi1997.github.io/tongluan-web/share.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="robots" content="noindex" />
-<meta name="theme-color" content="#ffd9a0" />
+<meta name="theme-color" content="#0f0b1e" />
 <link rel="icon" href="./app/icon-192.png" />
 <link rel="apple-touch-icon" href="./app/icon-180.png" />
+<link rel="preload" href="./fonts/noto-sans-myanmar-myanmar-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="./site.css" />
-<script>try{var l=localStorage.getItem('tl_site_lang');if(l==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}</script>
+<script>try{if(localStorage.getItem('tl_site_lang')==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}</script>
 </head>
 <body>
-<svg id="scene" aria-hidden="true"></svg>
+<div id="glow" aria-hidden="true"><i></i><i></i></div>
 <header>
-  <a class="logo" href="#top"><img src="./app/icon-192.png" alt="" width="36" height="36" /><b>TONGLUAN Recap</b></a>
-  <button id="lang" type="button"><span class="my" lang="en">English</span><span class="en" lang="my">မြန်မာ</span></button>
+  <a class="logo" href="#top"><img src="./app/icon-192.png" alt="" width="34" height="34" /><b>TONGLUAN</b></a>
+  <div class="seg" id="lang" role="group" aria-label="ဘာသာစကား / Language"><button type="button" data-v="my" lang="my">မြန်မာ</button><button type="button" data-v="en" lang="en">English</button></div>
 </header>
 <main id="top">
-  <section class="open" data-cue="အစ|Start">
-    <h1><span class="my"><i>Movie recap ကို</i> <i>ဖုန်းထဲမှာပဲ</i> <i>အစအဆုံး လုပ်ပါ</i></span><span class="en">Make a whole movie recap on your phone</span></h1>
-    <p class="sub"><span class="my">စာတန်းထိုး၊ ဘာသာပြန်၊ အသံထည့်၊ ဖြတ်ညှပ်ပြီး MP4 ထုတ်ပါ။ Browser ထဲမှာ တန်းသုံးလို့ရပါတယ်။</span><span class="en">Add captions, translate, add a voice, cut, and save the MP4. It runs in your browser.</span></p>
-    <a class="go" href="./app/"><span class="my">App ဖွင့်မယ်</span><span class="en">Open the app</span></a>
+  <section class="hero">
+    <div class="say">
+      <h1><span class="my"><i>Movie recap ကို</i> <i>ဖုန်းထဲမှာပဲ</i> <i>အစအဆုံး လုပ်ပါ</i></span><span class="en">Make a whole movie recap on your phone</span></h1>
+      <p><span class="my">စာတန်းထိုး၊ ဘာသာပြန်၊ အသံထည့်၊ ဖြတ်ညှပ်ပြီး MP4 ထုတ်ပါ။ Browser ထဲမှာ တန်းသုံးလို့ရပါတယ်။</span><span class="en">Add captions, translate, add a voice, cut, and save the MP4. It runs in your browser.</span></p>
+      <a class="go" href="./app/"><span class="my">App ဖွင့်မယ်</span><span class="en">Open the app</span></a>
+    </div>
+    <div class="studio" id="studio" aria-label="Demo">
+      <div class="stage"><div class="screen" id="screen"><svg id="film" aria-hidden="true"></svg><div id="mask" aria-hidden="true" hidden></div><p id="cap"><span></span></p></div></div>
+      <div class="deck">
+        <button type="button" id="play" aria-label="Play / Pause"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="a" d="M8 5l11 7-11 7z"/><path class="b" d="M7 5h4v14H7zM14 5h4v14h-4z"/></svg></button>
+        <div class="line"><div id="strip"></div><div id="cues" aria-hidden="true"></div><i id="head" aria-hidden="true"></i><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Demo timeline" /></div>
+      </div>
+      <div class="tools">
+        <div class="seg" id="sub" role="group" aria-label="စာတန်း ဘာသာစကား / Caption language"><button type="button" data-v="en" lang="en">English</button><button type="button" data-v="my" lang="my">မြန်မာ</button><button type="button" data-v="zo">Zomi</button></div>
+        <button type="button" class="chip" id="blur" aria-pressed="false"><span class="my">Blur လိုက်ဖုံး</span><span class="en">Follow blur</span></button>
+        <button type="button" class="chip" id="tall" aria-pressed="false">9:16</button>
+      </div>
+    </div>
   </section>
 
-  <section class="with-shot" data-cue="လုပ်နည်း|How">
+  <section class="tongues" aria-label="Languages">
+    <p lang="en">Good evening.</p>
+    <p lang="my">မင်္ဂလာညနေခင်းပါ</p>
+    <p>Nitak pha.</p>
+    <h2><span class="my">စာတန်းတစ်ကြောင်းကို မြန်မာ၊ Tedim Zomi၊ English ၃ မျိုးနဲ့ ထုတ်ပါ</span><span class="en">One line, in Myanmar, Tedim Zomi and English</span></h2>
+  </section>
+
+  <section class="how">
+    <figure><img src="./editor.webp" width="720" height="1429" loading="lazy" alt="TONGLUAN Recap editor" /></figure>
     <div>
-      <h2><span class="my">Video တစ်ခုကနေ recap တစ်ခု</span><span class="en">From one video to one recap</span></h2>
-      <ol class="box steps">
-        <li><span class="my"><b>Video ရွေးပါ။</b> ဖုန်း သို့မဟုတ် ကွန်ပျူတာထဲက ဖိုင်ကို ဖွင့်ပါ။</span><span class="en"><b>Pick a video.</b> Open a file from your phone or computer.</span></li>
-        <li><span class="my"><b>စာတန်းနဲ့ အသံ ထုတ်ပါ။</b> စကားကို စာတန်းပြောင်း၊ ဘာသာပြန်ပြီး AI အသံ ထည့်ပါ။ စာကြောင်းတိုင်းကို ပြင်လို့ရပါတယ်။</span><span class="en"><b>Make captions and a voice.</b> Turn speech into captions, translate them and add an AI voice. You can change every line.</span></li>
-        <li><span class="my"><b>ပြင်ပြီး Export နှိပ်ပါ။</b> Timeline မှာ ဖြတ်၊ ရွှေ့၊ စာနဲ့ သီချင်း ထည့်ပြီး MP4 သိမ်းပါ။</span><span class="en"><b>Edit, then export.</b> Cut, move, add text and music on the timeline, then save the MP4.</span></li>
+      <h2><span class="my"><i>Video တစ်ခုကနေ</i> <i>recap တစ်ခု</i></span><span class="en">From one video to one recap</span></h2>
+      <ol>
+        <li><b><span class="my">Video ရွေးပါ</span><span class="en">Pick a video</span></b><span class="my">ဖုန်း သို့မဟုတ် ကွန်ပျူတာထဲက ဖိုင်ကို ဖွင့်ပါ။</span><span class="en">Open a file from your phone or computer.</span></li>
+        <li><b><span class="my">စာတန်းနဲ့ အသံ ထုတ်ပါ</span><span class="en">Make captions and a voice</span></b><span class="my">စကားကို စာတန်းပြောင်း၊ ဘာသာပြန်ပြီး AI အသံ ထည့်ပါ။ စာကြောင်းတိုင်းကို ပြင်လို့ရပါတယ်။</span><span class="en">Turn speech into captions, translate them and add an AI voice. You can change every line.</span></li>
+        <li><b><span class="my">ပြင်ပြီး Export နှိပ်ပါ</span><span class="en">Edit, then export</span></b><span class="my">Timeline မှာ ဖြတ်၊ ရွှေ့၊ စာနဲ့ သီချင်း ထည့်ပြီး MP4 သိမ်းပါ။</span><span class="en">Cut, move, add text and music on the timeline, then save the MP4.</span></li>
       </ol>
     </div>
-    <img class="shot" src="./editor.webp" width="720" height="1429" alt="TONGLUAN Recap editor" />
   </section>
 
-  <section class="right" data-cue="ဘာပါလဲ|Tools">
+  <section class="kit">
+    <article class="curve">
+      <svg viewBox="0 0 520 240" aria-hidden="true"><path class="grid" d="M0 60H520M0 120H520M0 180H520"/><path id="kpath" d="M40 196C150 196 130 40 250 40S360 140 480 96"/><g class="keys"><path d="M40 186l10 10-10 10-10-10z"/><path d="M250 30l10 10-10 10-10-10z"/><path d="M480 86l10 10-10 10-10-10z"/></g><circle id="kdot" r="9"/></svg>
+      <h3>Keyframe graph</h3>
+      <p><span class="my">စာနဲ့ ပုံတွေ ဘယ်လို ရွေ့မလဲ ဆိုတာကို မျဉ်းကွေးနဲ့ ချိန်ပါ။</span><span class="en">Shape how text and pictures move with a curve.</span></p>
+    </article>
+    <article class="mix">
+      <div class="bars" aria-hidden="true"><i style="--v:34%"><b><span class="my">မူရင်း</span><span class="en">Film</span></b></i><i style="--v:88%"><b><span class="my">AI အသံ</span><span class="en">AI voice</span></b></i><i style="--v:52%"><b><span class="my">သီချင်း</span><span class="en">Music</span></b></i></div>
+      <h3><span class="my">အသံကို တစ်ခုချင်း ချိန်ပါ</span><span class="en">Mix each sound</span></h3>
+      <p><span class="my">မူရင်းအသံ၊ AI အသံနဲ့ သီချင်း အတိုးအကျယ်ကို သီးခြားစီ ပြင်ပါ။</span><span class="en">Set the film, the AI voice and the music one by one.</span></p>
+    </article>
+    <article class="res">
+      <p class="sizes" aria-hidden="true"><span>720p</span><span>1080p</span><span>1440p</span><span>2160p</span></p>
+      <p><span class="my">MP4 အရွယ်ကို 720p ကနေ 2160p အထိ ရွေးပါ။</span><span class="en">Choose the MP4 size, from 720p to 2160p.</span></p>
+    </article>
+  </section>
+
+  <section class="own">
+    <h2><span class="my"><i>Video က</i> <i>သင့်စက်ထဲမှာပဲ</i></span><span class="en">Your video stays with you</span></h2>
     <div>
-      <h2><span class="my">Recap လုပ်သူ လိုတာတွေ</span><span class="en">What a recap maker needs</span></h2>
-      <dl class="box">
-        <div><dt><span class="my">ဘာသာစကား ၃ မျိုး</span><span class="en">Three languages</span></dt><dd><span class="my">မြန်မာ၊ Tedim Zomi၊ English စာတန်းနဲ့ app မျက်နှာပြင်။</span><span class="en">Captions and app screens in Myanmar, Tedim Zomi and English.</span></dd></div>
-        <div><dt><span class="my">လိုက်ဖုံးတဲ့ blur</span><span class="en">Blur that follows</span></dt><dd><span class="my">Logo၊ မျက်နှာ သို့မဟုတ် စာကို ရွေးလိုက်ရင် ရွေ့တဲ့နောက် လိုက်ဖုံးပေးပါတယ်။</span><span class="en">Pick a logo, a face or some text, and the blur moves with it.</span></dd></div>
-        <div><dt><span class="my">Keyframe graph</span><span class="en">Keyframe graph</span></dt><dd><span class="my">စာနဲ့ ပုံတွေ ဘယ်လို ရွေ့မလဲ ဆိုတာကို မျဉ်းကွေးနဲ့ ချိန်ပါ။</span><span class="en">Shape how text and pictures move with a curve.</span></dd></div>
-        <div><dt><span class="my">သီချင်းနဲ့ အသံ</span><span class="en">Music and voice</span></dt><dd><span class="my">မူရင်းအသံ၊ AI အသံနဲ့ သီချင်းကို တစ်ခုချင်း အတိုးအကျယ် ချိန်ပါ။</span><span class="en">Set the level of the original sound, the AI voice and the music one by one.</span></dd></div>
-      </dl>
+      <p><span class="my">ဖြတ်ညှပ်တာနဲ့ MP4 ထုတ်တာကို သင့်ဖုန်း၊ ကွန်ပျူတာက ကိုယ်တိုင် လုပ်ပါတယ်။ TONGLUAN server ဆီ ဘာမှ မတင်ပါ။</span><span class="en">Your phone or computer does the editing and makes the MP4. Nothing is uploaded to a TONGLUAN server.</span></p>
+      <p><span class="my">AI စာတန်း၊ ဘာသာပြန်နဲ့ AI အသံ သုံးချင်ရင် Settings မှာ ကိုယ်ပိုင် API key ထည့်ရပါတယ်။ အဲဒီအခါ လိုတဲ့ အသံ၊ စာ သို့မဟုတ် ပုံကို သင်ရွေးထားတဲ့ AI service ဆီ ပို့ပါတယ်။</span><span class="en">For AI captions, translation and voices, add your own API key in Settings. The sound, text or pictures they need are then sent to the AI service you chose.</span></p>
     </div>
   </section>
 
-  <section data-cue="လုံခြုံမှု|Privacy">
-    <div>
-      <h2><span class="my">Video က သင့်စက်ထဲမှာပဲ</span><span class="en">Your video stays with you</span></h2>
-      <div class="box">
-        <p><span class="my">ဖြတ်ညှပ်တာနဲ့ MP4 ထုတ်တာကို သင့်ဖုန်း၊ ကွန်ပျူတာက ကိုယ်တိုင် လုပ်ပါတယ်။ TONGLUAN server ဆီ ဘာမှ မတင်ပါ။</span><span class="en">Your phone or computer does the editing and makes the MP4. Nothing is uploaded to a TONGLUAN server.</span></p>
-        <p><span class="my">AI စာတန်း၊ ဘာသာပြန်နဲ့ AI အသံ သုံးချင်ရင် Settings မှာ ကိုယ်ပိုင် API key ထည့်ရပါတယ်။ အဲဒီအခါ လိုတဲ့ အသံ၊ စာ သို့မဟုတ် ပုံကို သင်ရွေးထားတဲ့ AI service ဆီ ပို့ပါတယ်။</span><span class="en">For AI captions, translation and voices, add your own API key in Settings. The sound, text or pictures they need are then sent to the AI service you chose.</span></p>
-      </div>
+  <section class="put">
+    <div class="panel">
+      <h2><span class="my"><i>ဖုန်းမှာ</i> <i>app လို ထားပါ</i></span><span class="en">Keep it like an app</span></h2>
+      <div class="seg" id="dev" role="group" aria-label="Device"><button type="button" data-v="ios">iPhone</button><button type="button" data-v="and">Android</button><button type="button" data-v="pc"><span class="my">ကွန်ပျူတာ</span><span class="en">Computer</span></button></div>
+      <ol data-dev="ios">
+        <li><span class="my">ဒီစာမျက်နှာကို Safari နဲ့ ဖွင့်ပြီး “App ဖွင့်မယ်” ကို နှိပ်ပါ။</span><span class="en">Open this page in Safari and tap “Open the app”.</span></li>
+        <li><span class="my">Share ခလုတ်ကို နှိပ်ပါ။</span><span class="en">Tap the Share button.</span></li>
+        <li><span class="my">“Add to Home Screen” ကို ရွေးပြီး Add နှိပ်ပါ။</span><span class="en">Choose “Add to Home Screen”, then tap Add.</span></li>
+      </ol>
+      <ol data-dev="and">
+        <li><span class="my">ဒီစာမျက်နှာကို Chrome နဲ့ ဖွင့်ပြီး “App ဖွင့်မယ်” ကို နှိပ်ပါ။</span><span class="en">Open this page in Chrome and tap “Open the app”.</span></li>
+        <li><span class="my">ညာဘက်အပေါ်က အစက် ၃ စက်ကို နှိပ်ပါ။</span><span class="en">Tap the three dots at the top right.</span></li>
+        <li><span class="my">“Add to Home screen” သို့မဟုတ် “Install” ကို ရွေးပါ။</span><span class="en">Choose “Add to Home screen” or “Install”.</span></li>
+      </ol>
+      <ol data-dev="pc">
+        <li><span class="my">ဒီစာမျက်နှာကို Chrome သို့မဟုတ် Edge နဲ့ ဖွင့်ပြီး “App ဖွင့်မယ်” ကို နှိပ်ပါ။</span><span class="en">Open this page in Chrome or Edge and click “Open the app”.</span></li>
+        <li><span class="my">လိပ်စာဘားထဲက Install ပုံလေးကို နှိပ်ပါ။</span><span class="en">Click the Install icon in the address bar.</span></li>
+      </ol>
+      <p class="soft"><span class="my">Export လုပ်နေတုန်း စာမျက်နှာကို မပိတ်ပါနဲ့။</span><span class="en">Keep the page open while it exports.</span></p>
+    </div>
+    <div class="panel pro">
+      <h2>Pro</h2>
+      <p class="price">RM 100</p>
+      <p><span class="my">တစ်ခါပဲ ပေးရပါတယ်။ စက်တစ်လုံးအတွက် တစ်သက်တာ။ Video ပေါ်က TONGLUAN logo ကို ဖြုတ်ပေးပါတယ်။</span><span class="en">Paid once, for one device, for life. It takes the TONGLUAN logo off your videos.</span></p>
+      <p class="soft"><span class="my">App ထဲက Settings မှာ ဝယ်ပါ။ Browser data ဖျက်ရင် Pro ပျောက်နိုင်လို့ app ကို Home Screen မှာ အရင်ထည့်ပြီး အဲဒီကနေ ဝယ်ပါ။</span><span class="en">Buy it in Settings, inside the app. Clearing browser data can remove Pro, so add the app to your Home Screen first and buy it from there.</span></p>
     </div>
   </section>
 
-  <section class="right" data-cue="ထည့်နည်း|Install">
-    <div>
-      <h2><span class="my">ဖုန်းမှာ app လို ထားပါ</span><span class="en">Keep it like an app</span></h2>
-      <div class="box">
-        <h3>iPhone, iPad</h3>
-        <ol>
-          <li><span class="my">ဒီ link ကို Safari နဲ့ ဖွင့်ပြီး “App ဖွင့်မယ်” ကို နှိပ်ပါ။</span><span class="en">Open this link in Safari and tap “Open the app”.</span></li>
-          <li><span class="my">Share ခလုတ်ကို နှိပ်ပါ။</span><span class="en">Tap the Share button.</span></li>
-          <li><span class="my">“Add to Home Screen” ကို ရွေးပြီး Add နှိပ်ပါ။</span><span class="en">Choose “Add to Home Screen”, then tap Add.</span></li>
-        </ol>
-        <h3><span class="my">Android၊ ကွန်ပျူတာ</span><span class="en">Android and computers</span></h3>
-        <p><span class="my">Chrome သို့မဟုတ် Edge နဲ့ ဖွင့်ပါ။ Menu ထဲက “Install” သို့မဟုတ် “Add to Home screen” ကို ရွေးလို့ရပါတယ်။</span><span class="en">Open it in Chrome or Edge. You can choose “Install” or “Add to Home screen” in the menu.</span></p>
-        <p><span class="my">Export လုပ်နေတုန်း စာမျက်နှာကို မပိတ်ပါနဲ့။</span><span class="en">Keep the page open while it exports.</span></p>
-      </div>
-    </div>
-  </section>
-
-  <section data-cue="Pro|Pro">
-    <div>
-      <h2><span class="my">အခမဲ့ စပါ၊ ကြိုက်မှ Pro ဝယ်ပါ</span><span class="en">Start free, buy Pro if you like it</span></h2>
-      <div class="box">
-        <p><span class="my">အခမဲ့သုံးရင် video ပေါ်မှာ TONGLUAN logo ပါပါတယ်။ Pro မှာ logo မပါပါ။</span><span class="en">Free videos carry the TONGLUAN logo. Pro takes it off.</span></p>
-        <p class="price"><b>RM 100</b> <span class="my">တစ်ခါပဲ ပေးရပါတယ်။ စက်တစ်လုံးအတွက် တစ်သက်တာ။</span><span class="en">Paid once, for one device, for life.</span></p>
-        <p><span class="my">App ထဲက Settings မှာ ဝယ်လို့ရပါတယ်။ Browser data ဖျက်ရင် Pro ပျောက်နိုင်လို့ Home Screen မှာ အရင်ထည့်ပြီး အဲဒီကနေ ဖွင့်ဝယ်ပါ။</span><span class="en">Buy it in Settings, inside the app. Clearing browser data can remove Pro, so add the app to your Home Screen first and buy it from there.</span></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="open last" data-cue="အဆုံး|End">
+  <section class="end">
     <h2><span class="my"><i>သင့်ရဲ့ ပထမဆုံး</i> <i>recap ကို စလိုက်ပါ</i></span><span class="en">Start your first recap</span></h2>
     <a class="go" href="./app/"><span class="my">App ဖွင့်မယ်</span><span class="en">Open the app</span></a>
   </section>
 </main>
-<div id="line"><div id="cues" aria-hidden="true"></div><i id="head" aria-hidden="true"></i><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="စာမျက်နှာ timeline / Page timeline" /></div>
+<a class="go dock" id="dock" href="./app/" tabindex="-1" aria-hidden="true"><span class="my">App ဖွင့်မယ်</span><span class="en">Open the app</span></a>
 <script src="./scene.js"></script>
 <script src="./site.js"></script>
 </body>
