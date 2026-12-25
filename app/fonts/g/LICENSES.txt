@@ -1,0 +1,589 @@
+The fonts in this folder are the Latin subsets published by Fontsource (npm @fontsource/*) from Google Fonts. Each is licensed under the SIL Open Font License, Version 1.1, printed below the list.
+
+ADLaM Display (adlam-display.woff2): Copyright 2022 by Microsoft. All rights reserved.
+Abhaya Libre (abhaya-libre.woff2): Copyright 1996-2015 Pushpananda Ekanayake Copyright 2015 Sol Matas Copyright 2015 Mooniak AbhayaLibre-Medium.ttf
+Aboreto (aboreto.woff2): Copyright 2022 The Aboreto Project Authors
+Afacad Flux (afacad-flux.woff2): Copyright 2023 The Afacad Project Authors
+Agbalumo (agbalumo.woff2): Copyright 2023 The Agbalumo Project Authors
+Agu Display (agu-display.woff2): Copyright 2024 The Agu Display Project Authors
+Akronim (akronim.woff2): Copyright 2012 Grzegorz Klimczewski, Fonty.PL www.fonty.pl, with Reserved Font Name 'Akronim'
+Akshar (akshar.woff2): Copyright 2020 The Akshar Type Project Authors
+Aladin (aladin.woff2): Copyright 2009 Angel Koziupa Copyright 2009 Alejandro Paul with Reserved Font Name "Aladin"
+Alata (alata.woff2): Copyright 2019 The Alata Project Authors
+Alegreya (alegreya.woff2): Copyright 2011 The Alegreya Project Authors Alegreya-Italic[wght].ttf
+Alegreya Sans (alegreya-sans.woff2): Copyright 2013 The Alegreya Sans Project Authors AlegreyaSans-ThinItalic.ttf
+Aleo (aleo.woff2): Copyright 2013 The Aleo Project Authors Aleo-Italic[wght].ttf
+Alex Brush (alex-brush.woff2): Copyright 2011 The Alex Brush Project Authors
+Alfa Slab One (alfa-slab-one.woff2): Copyright 2016 The Alfa Slab One Project Authors with Reserved Font Name "Alfa Slab".
+Alice (alice.woff2): Copyright 2011 The Alice Project Authors
+Allan (allan.woff2): Copyright 2010-2012, Anton Koovit with Reserved Font Name 'Allan' Allan-Bold.ttf
+Allerta Stencil (allerta-stencil.woff2): Copyright 2009, Matt McInerney with Reserved Font Name Allerta.
+Allison (allison.woff2): Copyright 2020 The Allison Project Authors
+Allura (allura.woff2): Copyright 2010 The Allura Project Authors
+Alumni Sans (alumni-sans.woff2): Copyright 2015 The Alumni Sans Project Authors AlumniSans-Italic[wght].ttf
+Alumni Sans Inline One (alumni-sans-inline-one.woff2): Copyright 2014 The Alumni Sans Inline Project Authors AlumniSansInlineOne-Italic.ttf
+Amarante (amarante.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Amarante".
+Amatic SC (amatic-sc.woff2): Copyright 2015 The Amatic SC Project Authors AmaticSC-Bold.ttf
+Annie Use Your Telescope (annie-use-your-telescope.woff2): Copyright 2010, Kimberly Geswein kimberlygeswein.com
+Anta (anta.woff2): Copyright 2019 The Anta Project Authors
+Antic Didone (antic-didone.woff2): Copyright 2011, Santiago Orozco with Reserved Font Name Antic Didone.
+Antonio (antonio.woff2): Copyright 2013 The Antonio Project Authors
+Anybody (anybody.woff2): Copyright 2020 The Anybody Project Authors Anybody-Italic[wdth,wght].ttf
+Arbutus (arbutus.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Arbutus". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Architects Daughter (architects-daughter.woff2): Copyright 2010, Kimberly Geswein kimberlygeswein.com
+Archivo (archivo.woff2): Copyright 2020 The Archivo Project Authors Archivo-Italic[wdth,wght].ttf
+Archivo Black (archivo-black.woff2): Copyright 2017 The Archivo Black Project Authors
+Archivo Narrow (archivo-narrow.woff2): Copyright 2019 The Archivo Narrow Project Authors ArchivoNarrow-Italic[wght].ttf
+Are You Serious (are-you-serious.woff2): Copyright 2004 The RU Serius Project Authors
+Arizonia (arizonia.woff2): Copyright 2007-2021 The Arizonia Project Authors
+Arvo (arvo.woff2): Copyright 2010 Anton Koovit. Arvo-Italic.ttf
+Asimovian (asimovian.woff2): Copyright 2024 The Asimovian Project Authors
+Asset (asset.woff2): Copyright 2023 The Asset Project Authors
+Astloch (astloch.woff2): Copyright 2011 The Astloch Project Authors Astloch-Bold.ttf
+Atkinson Hyperlegible Next (atkinson-hyperlegible-next.woff2): Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors AtkinsonHyperlegibleNext-Italic[wght].ttf
+Atma (atma.woff2): Copyright 2015 The Atma Project Authors www.black-foundry.com Atma-Regular.ttf
+Atomic Age (atomic-age.woff2): Copyright 2013 - 2016, Sorkin Type Co www.sorkintype.com with Reserved Font Name 'Atomic Age'.
+Audiowide (audiowide.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Audiowide"
+Averia Gruesa Libre (averia-gruesa-libre.woff2): Copyright 2011, Dan Sayers with Reserved Font Name 'Averia' and 'Averia Libre'.
+BBH Bartle (bbh-bartle.woff2): Copyright 2025 The BBH Project Authors
+BBH Bogle (bbh-bogle.woff2): Copyright 2025 The BBH Project Authors
+BBH Hegarty (bbh-hegarty.woff2): Copyright 2025 The BBH Project Authors
+Bacasime Antique (bacasime-antique.woff2): Copyright 2023 The Bacasime Antique Project Authors with Reserved Font Name "Playfair".
+Bad Script (bad-script.woff2): Copyright 2011 The Bad Script Project Authors
+Badeen Display (badeen-display.woff2): Copyright 2024 The Badeen Project Authors
+Bahiana (bahiana.woff2): Copyright 2016 The Bahiana Project Authors
+Bahianita (bahianita.woff2): Copyright 2018 The Bahianita Project Authors
+Bai Jamjuree (bai-jamjuree.woff2): Copyright 2018 Bai Jamjuree BaiJamjuree-ExtraLightItalic.ttf
+Bakbak One (bakbak-one.woff2): Copyright 2021 The Bakbak One Project Authors
+Barlow Condensed (barlow-condensed.woff2): Copyright 2017 The Barlow Project Authors BarlowCondensed-ThinItalic.ttf
+Barrio (barrio.woff2): Copyright 2016 The Barrio Project Authors
+Baskervville (baskervville.woff2): Copyright 2018 The Baskervville Project Authors Baskervville-Italic[wght].ttf
+Beau Rivage (beau-rivage.woff2): Copyright 2004 The Beau Rivage Project Authors
+Belanosima (belanosima.woff2): Copyright 2023 The Belanosima Project Authors with Reserved Font Name "Josefin Sans". Belanosima-SemiBold.ttf
+Bellota (bellota.woff2): Copyright 2019 The Bellota Project Authors Bellota-LightItalic.ttf
+Berkshire Swash (berkshire-swash.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Berkshire Swash"
+Besley (besley.woff2): Copyright 2020 The Besley Project Authors Besley-Italic[wght].ttf
+Beth Ellen (beth-ellen.woff2): Copyright 2019 The Beth Ellen Project Authors
+Bevan (bevan.woff2): Copyright 2016 The Bevan Project Authors Bevan-Italic.ttf
+Big Shoulders (big-shoulders.woff2): Copyright 2019 The Big Shoulders Project Authors
+Big Shoulders Inline (big-shoulders-inline.woff2): Copyright 2019 The Big Shoulders Project Authors
+Bigelow Rules (bigelow-rules.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Bigelow Rules"
+Bigshot One (bigshot-one.woff2): Copyright 2011 by Gesine Todt. All rights reserved.
+BioRhyme (biorhyme.woff2): Copyright 2016 The BioRhyme Project Authors
+Birthstone (birthstone.woff2): Copyright 2019 The Birthstone Project Authors
+Bitcount (bitcount.woff2): Copyright 2024 The Bitcount Project Authors
+Bitcount Grid Double (bitcount-grid-double.woff2): Copyright 2024 The Bitcount Project Authors
+Bitcount Prop Single (bitcount-prop-single.woff2): Copyright 2024 The Bitcount Project Authors
+Bitter (bitter.woff2): Copyright 2011 The Bitter Project Authors Bitter-Italic[wght].ttf
+Black Ops One (black-ops-one.woff2): Copyright 2022 The PinyonScript Project Authors
+Blinker (blinker.woff2): Copyright 2019 the Blinker project authors Blinker-ExtraLight.ttf
+Bodoni Moda (bodoni-moda.woff2): Copyright 2020 The Bodoni Moda Project Authors BodoniModa-Italic[opsz,wght].ttf
+Boldonse (boldonse.woff2): Copyright 2024 The Boldonse Project Authors
+Bonbon (bonbon.woff2): Copyright 2011, Cyreal www.cyreal.org with Reserved Font Name "Bonbon". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Boogaloo (boogaloo.woff2): Copyright 2011, John Vargas Beltran with Reserved Font Name "Boogaloo".
+Borel (borel.woff2): Copyright 2023 The Borel Project Authors
+Bowlby One (bowlby-one.woff2): Copyright 2011 by vernon adams with Reserved Font Names "Bowlby" "Bowlby One" and "Bowlby One SC". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Bree Serif (bree-serif.woff2): Copyright 2011, TypeTogether www.type-together.com, with Reserved Font Names "Bree" and "Bree Serif"
+Bricolage Grotesque (bricolage-grotesque.woff2): Copyright 2022 The Bricolage Grotesque Project Authors
+Bruno Ace (bruno-ace.woff2): Copyright 2023 The Bruno Ace Project Authors
+Bubblegum Sans (bubblegum-sans.woff2): Copyright 2011 Angel Koziupa Copyright 2011 Alejandro Paul with Reserved Font Name "Bubblegum Sans"
+Bungee Inline (bungee-inline.woff2): Copyright 2023 The Bungee Project Authors
+Bungee Shade (bungee-shade.woff2): Copyright 2023 The Bungee Project Authors
+Butcherman (butcherman.woff2): Copyright 2011, Typomondo, with Reserved Font Name "Butcherman".
+Bytesized (bytesized.woff2): Copyright 2024 The Bytesized Project Authors
+Cabin (cabin.woff2): Copyright 2018 The Cabin Project Authors Cabin-Italic[wdth,wght].ttf
+Caesar Dressing (caesar-dressing.woff2): Copyright 2011 by Open Window with Reseved Font Name "Caesar Dressing"
+Cal Sans (cal-sans.woff2): Copyright 2021 The Cal Sans Project Authors
+Calistoga (calistoga.woff2): Copyright 2019 The Calistoga Project Authors
+Caprasimo (caprasimo.woff2): Copyright 2023 The Caprasimo Project Authors
+Caramel (caramel.woff2): Copyright 2004-2021 The Caramel Project Authors
+Cardo (cardo.woff2): Copyright 2002-2011, David J. Perry Cardo-Italic.ttf
+Carter One (carter-one.woff2): Copyright 2011 by vernon adams. All rights reserved.
+Caveat Brush (caveat-brush.woff2): Copyright 2015 Google Inc. All Rights Reserved.
+Cedarville Cursive (cedarville-cursive.woff2): Copyright 2010, Kimberly Geswein kimberlygeswein.com
+Ceviche One (ceviche-one.woff2): Copyright 2011 by LatinoType Limitada with Reserved Font Names "Cecivhe" and "Ceviche One"
+Changa One (changa-one.woff2): Copyright 2011, Eduardo Tunni with Reserved Font Name "Changa" ChangaOne-Italic.ttf
+Chango (chango.woff2): Copyright 2011 Fontstage with Reserved Font Name "Chango"
+Charm (charm.woff2): Copyright 2018 The Charm Project Authors Charm-Bold.ttf
+Chelsea Market (chelsea-market.woff2): Copyright 2011 by Font Diner, Inc DBA Tart Workshop with Reseved Font Name "Chelsea Market"
+Cherry Swash (cherry-swash.woff2): Copyright 2012, Natalia Kasatkina CherrySwash-Bold.ttf
+Chicle (chicle.woff2): Copyright 2007 Angel Koziupa Copyright 2007 Alejandro Paul with Reserved Font Name "Chicle"
+Chonburi (chonburi.woff2): Copyright 2015, Cadson Demak
+Cinzel (cinzel.woff2): Copyright 2020 The Cinzel Project Authors
+Cinzel Decorative (cinzel-decorative.woff2): Copyright 2012 Natanael Gama with Reserved Font Name 'Cinzel' CinzelDecorative-Bold.ttf
+Climate Crisis (climate-crisis.woff2): Copyright 2020 The Climate Crisis Project Authors
+Coiny (coiny.woff2): Copyright 2015 Marcelo Magalhaes @marcelommp
+Comfortaa (comfortaa.woff2): Copyright 2011 The Comfortaa Project Authors with Reserved Font Name "Comfortaa".
+Comic Neue (comic-neue.woff2): Copyright 2014 The Comic Neue Project Authors ComicNeue-LightItalic.ttf
+Comic Relief (comic-relief.woff2): Copyright 2013 The Comic Relief Project Authors ComicRelief-Bold.ttf
+Commissioner (commissioner.woff2): Copyright 2019 The Commissioner Project Authors github.com/kosbarts/Commissioner
+Concert One (concert-one.woff2): Copyright 2011, 2011 Johan Kallas Copyright 2011, 2011 Mihkel Virkus with Reserved Font Name Concert.
+Contrail One (contrail-one.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Names "Contrail" and "Contrail One".
+Cookie (cookie.woff2): Copyright 2011 by Ania Kruk with Reserved Font Name Cookie.
+Coral Pixels (coral-pixels.woff2): Copyright 2024 The Coral Pixels Project Authors
+Corinthia (corinthia.woff2): Copyright 2010 The Corinthia Project Authors Corinthia-Bold.ttf
+Cormorant Garamond (cormorant-garamond.woff2): Copyright 2015 The Cormorant Project Authors github.com/CatharsisFonts/Cormorant CormorantGaramond-Italic[wght].ttf
+Courgette (courgette.woff2): Copyright 2012, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Courgette".
+Courier Prime (courier-prime.woff2): Copyright 2015 The Courier Prime Project Authors CourierPrime-Italic.ttf
+Crete Round (crete-round.woff2): Copyright 2011, TypeTogether www.type-together.com with Reserved Font Names "Crete" and "Crete Round" CreteRound-Italic.ttf
+Crimson Pro (crimson-pro.woff2): Copyright 2018 The Crimson Pro Project Authors CrimsonPro-Italic[wght].ttf
+Croissant One (croissant-one.woff2): Copyright 2012, Eduardo Tunni with Reserved Font Name 'Croissant'
+DM Mono (dm-mono.woff2): Copyright 2020 The DM Mono Project Authors DMMono-LightItalic.ttf
+DM Sans (dm-sans.woff2): Copyright 2014 The DM Sans Project Authors DMSans-Italic[opsz,wght].ttf
+DM Serif Display (dm-serif-display.woff2): Copyright 2014 - 2017 Adobe Systems Incorporated with Reserved Font Name 'Source'. Copyright 2019 Google LLC. DMSerifDisplay-Italic.ttf
+Damion (damion.woff2): Copyright 2014 The Damion Project Authors
+Dancing Script (dancing-script.woff2): Copyright 2016 The Dancing Script Project Authors with Reserved Font Name 'Dancing Script'.
+Danfo (danfo.woff2): Copyright 2024 The Tac Project Authors
+Darker Grotesque (darker-grotesque.woff2): Copyright 2019 The Darker Grotesque Project Authors
+Days One (days-one.woff2): Copyright 2009 by Alexander Kalachev, Alexey Maslov, Jovanny Lemonad All rights reserved.
+Delicious Handrawn (delicious-handrawn.woff2): Copyright 2022 The Delicious Handrawn Project Authors
+Delius (delius.woff2): Copyright 2010 by Natalia Raices All rights reserved.
+Devonshire (devonshire.woff2): Copyright 2011 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Devonshire"
+Diplomata (diplomata.woff2): Copyright 2011 The Diplomata Project Authors with Reserved Font Name "Diplomata"
+Dosis (dosis.woff2): Copyright 2011 The Dosis Project Authors
+Doto (doto.woff2): Copyright 2024-2024 The Doto Project Authors
+DynaPuff (dynapuff.woff2): Copyright 2021 The DynaPuff Project Authors
+EB Garamond (eb-garamond.woff2): Copyright 2017 The EB Garamond Project Authors EBGaramond-Italic[wght].ttf
+Eater (eater.woff2): Copyright 2011, Vernon Adams DBA Typomondo with Reserved Font Name "Eater"
+Edu NSW ACT Foundation (edu-nsw-act-foundation.woff2): Copyright 2022 The AU School Handwriting Fonts Project Authors
+Electrolize (electrolize.woff2): Copyright 2011, Cyreal www.cyreal.org with Reserved Font Name "Electrolize" This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Elsie (elsie.woff2): Copyright 2010-2012, Alejandro Inler with Reserved Font Name 'Elsie' Elsie-Black.ttf
+Emblema One (emblema-one.woff2): Copyright 2011 by Sorkin Type Co with Reserved Font Names "Emblema" and "Emblema One"
+Engagement (engagement.woff2): Copyright 2011 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Engagement"
+Ephesis (ephesis.woff2): Copyright 2004-2021 The Ephesis Project Authors
+Epilogue (epilogue.woff2): Copyright 2020 The Epilogue Project Authors Epilogue-Italic[wght].ttf
+Epunda Slab (epunda-slab.woff2): Copyright 2023 The Epunda Slab Project Authors EpundaSlab-Italic[wght].ttf
+Erica One (erica-one.woff2): Copyright 2011 by LatinoType Limitada with Reserved Font Names "Erica" "Erica One"
+Ewert (ewert.woff2): Copyright 2011, Johan Kallas Copyright 2011 Mihkel Virkus with Reserved Font Name Ewert.
+Exile (exile.woff2): Copyright 2022 The Exile Project Authors
+Exo 2 (exo-2.woff2): Copyright 2013 The Exo 2 Project Authors Exo2-Italic[wght].ttf
+Faculty Glyphic (faculty-glyphic.woff2): Copyright 2024 The Faculty Glyphic Project Authors
+Fahkwang (fahkwang.woff2): Copyright 2018 The Fahkwang Project Authors Fahkwang-ExtraLightItalic.ttf
+Fascinate (fascinate.woff2): Copyright 2011 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Fascinate"
+Faster One (faster-one.woff2): Copyright 2012 The Faster Project Authors with Reserved Font Name 'Faster'
+Federant (federant.woff2): Copyright 2011, Cyreal www.cyreal.org, with Reserved Font Name 'Federant'.
+Festive (festive.woff2): Copyright 2015 The Festive Pro Project Authors
+Figtree (figtree.woff2): Copyright 2022 The Figtree Project Authors Figtree-Italic[wght].ttf
+Finger Paint (finger-paint.woff2): Copyright 2011 by Ralph du Carrois, with Reserved Font Name 'Finger Paint'
+Fjalla One (fjalla-one.woff2): Copyright 2012 The Fjalla Project Authors
+Foldit (foldit.woff2): Copyright 2021-2022 The Foldit Font Project Authors
+Fondamento (fondamento.woff2): Copyright 2011 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Fondamento" Fondamento-Italic.ttf
+Francois One (francois-one.woff2): Copyright 2011 The Francois One Project Authors
+Frank Ruhl Libre (frank-ruhl-libre.woff2): Copyright 2015 The Frank Ruhl Libre Project Authors
+Fraunces (fraunces.woff2): Copyright 2020 The Fraunces Project Authors github.com/undercasetype/Fraunces Fraunces-Italic[SOFT,WONK,opsz,wght].ttf
+Freckle Face (freckle-face.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Freckle Face"
+Fredoka (fredoka.woff2): Copyright 2016 The Fredoka Project Authors
+Fugaz One (fugaz-one.woff2): Copyright 2011 by LatinoType Limitada with Reserved Font Names "Fugaz" and "Fugaz One"
+Fuzzy Bubbles (fuzzy-bubbles.woff2): Copyright 2005 The Fuzzy Bubbles Project Authors FuzzyBubbles-Bold.ttf
+Gajraj One (gajraj-one.woff2): Copyright 2022 The GajrajOne Project Authors
+Galindo (galindo.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Galindo"
+Geist (geist.woff2): Copyright 2024 The Geist Project Authors
+Geist Mono (geist-mono.woff2): Copyright 2024 The Geist Project Authors
+Genos (genos.woff2): Copyright 2011 The Genos Project Authors Genos-Italic[wght].ttf
+Georama (georama.woff2): Copyright 2020 The Georama Project Authors Georama-Italic[wdth,wght].ttf
+Geostar (geostar.woff2): Copyright 2011, Admix Designs with Reserved Font Name Geostar.
+Germania One (germania-one.woff2): Copyright 2011 by John Vargas Beltran with Reserved Font Name "Germania One"
+Gilda Display (gilda-display.woff2): Copyright 2012 The Gilda Display Project Authors with Reserved Font Name 'Gilda'.
+Girassol (girassol.woff2): Copyright 2019 The Girassol Project Authors
+Gloock (gloock.woff2): Copyright 2022 The Gloock Project Authors
+Gloria Hallelujah (gloria-hallelujah.woff2): Copyright 2010, Kimberly Geswein kimberlygeswein.com
+Gluten (gluten.woff2): Copyright 2020 The Gluten Project Authors
+Goblin One (goblin-one.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Goblin". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Gochi Hand (gochi-hand.woff2): Copyright 2011, Huerta Tipografica www.huertatipografica.com.ar with Reserved Font Names "Gochi" and "Gochi Hand"
+Goldman (goldman.woff2): Copyright 2018 The Goldman Project Authors Goldman-Bold.ttf
+Google Sans (google-sans.woff2): Copyright 2017 Google, Inc. All Rights Reserved. GoogleSans-Italic[GRAD,opsz,wght].ttf
+Graduate (graduate.woff2): Copyright 2012, Eduardo Tunni with Reserved Font Name "Graduate"
+Grand Hotel (grand-hotel.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Grand Hotel"
+Grandstander (grandstander.woff2): Copyright 2020 The Grandstander Project Authors Grandstander-Italic[wght].ttf
+Grape Nuts (grape-nuts.woff2): Copyright 2003 The Grape Nuts Project Authors
+Gravitas One (gravitas-one.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Gravitas". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Grechen Fuemen (grechen-fuemen.woff2): Copyright 2003-2021 The Grechen Fuemen Project Authors
+Grenze Gotisch (grenze-gotisch.woff2): Copyright 2020 The Grenze Gotisch Project Authors
+Griffy (griffy.woff2): Copyright 2012 by Font Diner, Inc DBA Neapolitan with Reseved Font Name "Griffy"
+Gruppo (gruppo.woff2): Copyright 2010 The Gruppo Project Authors
+Gwendolyn (gwendolyn.woff2): Copyright 2015 The Gwendolyn Project Authors Gwendolyn-Bold.ttf
+Hammersmith One (hammersmith-one.woff2): Copyright 2011, Sorkin Type Co. www.sorkintype.com with Reserved Font Name "Hammersmith One". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Hanalei Fill (hanalei-fill.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Hanalei Fill"
+Handlee (handlee.woff2): Copyright 2011, Admix Designs with Reserved Font Name Handlee.
+Henny Penny (henny-penny.woff2): Copyright 2012, Brownfox with Reserved Font Name "Henny Penny"
+Hepta Slab (hepta-slab.woff2): Copyright 2018 The Hepta Slab Project Authors
+Holtwood One SC (holtwood-one-sc.woff2): Copyright 2011 The Holtwood Project Authors
+Host Grotesk (host-grotesk.woff2): Copyright 2023 The Host Grotesk Project Authors HostGrotesk-Italic[wght].ttf
+Hubot Sans (hubot-sans.woff2): Copyright 2021 The Hubot Sans Project Authors with Reserved Font Name "Hubot" HubotSans-Italic[wdth,wght].ttf
+Hurricane (hurricane.woff2): Copyright 2016-2021 The Hurricane Project Authors
+Ibarra Real Nova (ibarra-real-nova.woff2): Copyright 2007 The Ibarra Real Nova Project Authors IbarraRealNova-Italic[wght].ttf
+Iceberg (iceberg.woff2): Copyright 2011, Cyreal www.cyreal.org with Reserved Font Name "Iceberg".
+Iceland (iceland.woff2): Copyright 2011, Cyreal www.cyreal.org with Reserved Font Name "Iceland". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Imbue (imbue.woff2): Copyright 2020 The Imbue Project Authors
+Imperial Script (imperial-script.woff2): Copyright 2008 The Imperial Script Project Authors
+Inclusive Sans (inclusive-sans.woff2): Copyright 2024 The Inclusive Sans Project Authors InclusiveSans-Italic[wght].ttf
+Indie Flower (indie-flower.woff2): Copyright 2010 The Indie Flower Authors kimberlygeswein.com
+Instrument Serif (instrument-serif.woff2): Copyright 2022 The Instrument Serif Project Authors InstrumentSerif-Italic.ttf
+Inter (inter.woff2): Copyright 2016 The Inter Project Authors Inter-Italic[opsz,wght].ttf
+Italiana (italiana.woff2): Copyright 2011 by Santiago Orozco with reserved name Italiana
+Italianno (italianno.woff2): Copyright 2009 The Italianno Project Authors
+Itim (itim.woff2): Copyright 2015, Cadson Demak Copyright 2014, Pablo Impallari
+Jacquard 12 (jacquard-12.woff2): Copyright 2023 The Soft Type Project Authors
+Jacquard 24 (jacquard-24.woff2): Copyright 2023 The Soft Type Project Authors
+Jacquarda Bastarda 9 (jacquarda-bastarda-9.woff2): Copyright 2023 The Soft Type Project Authors
+Jacques Francois Shadow (jacques-francois-shadow.woff2): Copyright 2011, Cyreal www.cyreal.org with Reserved Font Name 'Jacques Francois'
+Jaini (jaini.woff2): Copyright 2023 The Jaini Project Authors
+Jaro (jaro.woff2): Copyright 2023 The Jaro Project Authors
+Jersey 10 (jersey-10.woff2): Copyright 2023 The Soft Type Project Authors
+Jersey 25 (jersey-25.woff2): Copyright 2023 The Soft Type Project Authors
+Jockey One (jockey-one.woff2): Copyright 2011, Copyright 2011, TypeTogether www.type-together.com with Reserved Font Names "Jockey" and "Jockey One"
+Jolly Lodger (jolly-lodger.woff2): Copyright 2012 by Font Diner, Inc with Reseved Font Name "Jolly Lodger"
+Josefin Sans (josefin-sans.woff2): Copyright 2010 The Josefin Sans Project Authors with Reserved Font Name "Josefin Sans". JosefinSans-Italic[wght].ttf
+Josefin Slab (josefin-slab.woff2): Copyright 2020 The Josefin Slab Project Authors with Reserved Font Name Josefin. JosefinSlab-Italic[wght].ttf
+Jost (jost.woff2): Copyright 2020 The Jost Project Authors Jost-Italic[wght].ttf
+Julius Sans One (julius-sans-one.woff2): Copyright 2012, LatinoType with Reserved Font Names 'Julius'
+Jura (jura.woff2): Copyright 2019 The Jura Project Authors
+Kablammo (kablammo.woff2): Copyright 2023 The Kablammo Project Authors
+Kalam (kalam.woff2): Copyright 2014 Indian Type Foundry Kalam-Regular.ttf
+Kalnia (kalnia.woff2): Copyright 2022 The Kalnia Project Authors
+Kanit (kanit.woff2): Copyright 2020 The Kanit Project Authors Kanit-ThinItalic.ttf
+Karantina (karantina.woff2): Copyright 2020 The Karantina Project Authors Karantina-Regular.ttf
+Karla (karla.woff2): Copyright 2019 The Karla Project Authors Karla-Italic[wght].ttf
+Kaushan Script (kaushan-script.woff2): Copyright 2011, Pablo Impallari Copyright 2011, Igino Marini. with Reserved Font Name Kaushan Script.
+Kavoon (kavoon.woff2): Copyright 2011-2012, Sorkin Type Co www.sorkintype.com with Reserved Font Name 'Kavoon'
+Keania One (keania-one.woff2): Copyright 2012, Julia Petretta with Reserved Font Name 'Keania'
+Kelly Slab (kelly-slab.woff2): Copyright 2011, Denis Masharov with Reserved Font Names "Kelly", "Kelly Slab".
+Kenia (kenia.woff2): Copyright 2010, Julia Petretta with Reserved Font Name Kenia
+Khand (khand.woff2): Copyright 2014 Indian Type Foundry Khand-Regular.ttf
+Knewave (knewave.woff2): Copyright 2011 by Tyler Finck. All rights reserved.
+Kodchasan (kodchasan.woff2): Copyright 2018 The Kodchasan Project Authors Kodchasan-ExtraLightItalic.ttf
+Kolker Brush (kolker-brush.woff2): Copyright 2004 The Kolker Brush Project Authors
+Kristi (kristi.woff2): Copyright 2010, Birgit Pulk All rights reserved. Licenced under SIL OFL v1.1
+Krona One (krona-one.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Krona".
+Lacquer (lacquer.woff2): Copyright 2019 The Lacquer Project Authors
+Lancelot (lancelot.woff2): Copyright 2011 by Marion Kadi All rights reserved. Licenced under SIL OFL v1.1
+Lato (lato.woff2): Copyright 2010-2011 by tyPoland Lukasz Dziedzic with Reserved Font Name "Lato". Licensed under the SIL Open Font License, Version 1.1. Lato-HairlineItalic.ttf
+Lavishly Yours (lavishly-yours.woff2): Copyright 2014-2021 The Lavishly Yours Project Authors
+League Gothic (league-gothic.woff2): Copyright 2020 The League Gothic Project Authors
+League Spartan (league-spartan.woff2): Copyright 2020 The League Spartan Project Authors
+Leckerli One (leckerli-one.woff2): Copyright 2011 Gesine Todt www.gesine-todt.de with Reserved Font Names "Leckerli"
+Lemon (lemon.woff2): Copyright 2011 The Lemon Project Authors with Reserved Font Name "Lemon"
+Lexend (lexend.woff2): Copyright 2019 The Lexend Project Authors
+Lexend Giga (lexend-giga.woff2): Copyright 2019 The Lexend Project Authors
+Lexend Zetta (lexend-zetta.woff2): Copyright 2019 The Lexend Project Authors
+Libre Baskerville (libre-baskerville.woff2): Copyright 2012 The Libre Baskerville Project Authors LibreBaskerville-Italic[wght].ttf
+Libre Bodoni (libre-bodoni.woff2): Copyright 2012 The Libre Bodoni Project Authors LibreBodoni-Italic[wght].ttf
+Libre Caslon Display (libre-caslon-display.woff2): Copyright 2012 The Libre Caslon Display Authors
+Licorice (licorice.woff2): Copyright 2004 The Licorice Project Authors
+Life Savers (life-savers.woff2): Copyright 2012 The Life Savers Project Authors LifeSavers-Bold.ttf
+Lilita One (lilita-one.woff2): Copyright 2011 Juan Montoreano with Reserved Font Names "Lilita One"
+Limelight (limelight.woff2): Copyright 2010 by Sorkin Type Co with Reserved Font Name Limelight. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Literata (literata.woff2): Copyright 2017 The Literata Project Authors Literata-Italic[opsz,wght].ttf
+Lobster (lobster.woff2): Copyright 2010 The Lobster Project Authors with Reserved Font Name "Lobster".
+Lobster Two (lobster-two.woff2): Copyright 2011 by Pablo Impallari www.impallari.com All rights reserved. LobsterTwo-Italic.ttf
+Londrina Shadow (londrina-shadow.woff2): Copyright 2011 The Londrina Shadow Authors with Reserved Font Name "Londrina Shadow"
+Londrina Solid (londrina-solid.woff2): Copyright 2011 The Londrina Solid Authors with Reserved Font Name "Londrina Solid" LondrinaSolid-Light.ttf
+Lora (lora.woff2): Copyright 2011 The Lora Project Authors with Reserved Font Name "Lora". Lora-Italic[wght].ttf
+Love Light (love-light.woff2): Copyright 2003 The Love Light Project Authors
+Love Ya Like A Sister (love-ya-like-a-sister.woff2): Copyright 2011 by Kimberly Geswein All rights reserved.
+Lumanosimo (lumanosimo.woff2): Copyright 2023 The Lumanosimo Project Authors
+Macondo (macondo.woff2): Copyright 1997 - 2011, John Vargas Beltran. with Reserved Font Name "Macondo"
+Major Mono Display (major-mono-display.woff2): Copyright 2018 The Major Mono Project Authors
+Mali (mali.woff2): Copyright 2018 The Mali Project Authors Mali-ExtraLightItalic.ttf
+Manrope (manrope.woff2): Copyright 2019 The Manrope Project Authors
+Mansalva (mansalva.woff2): Copyright 2022 The Mansalva Project Authors
+Manufacturing Consent (manufacturing-consent.woff2): Copyright 2019 The Manufacturing Consent Project Authors
+Marcellus (marcellus.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Marcellus"
+Marck Script (marck-script.woff2): Copyright 2011, Denis Masharov Marck Fogel, with Reserved Font Names "Marck Script".
+Margarine (margarine.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Margarine"
+Martian Mono (martian-mono.woff2): Copyright 2020 The Martian Mono Project Authors
+Matemasie (matemasie.woff2): Copyright 2024 The Matemasie Project Authors
+McLaren (mclaren.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "McLaren"
+Mea Culpa (mea-culpa.woff2): Copyright 2003-2021 The Mea Culpa Project Authors
+Meddon (meddon.woff2): Copyright 2011 by Vernon Adams with Reserved Font Name 'Meddon'. All rights reserved.
+MedievalSharp (medievalsharp.woff2): Copyright 2011, Wojciech 'wmk69' Kalinowski
+Merienda (merienda.woff2): Copyright 2017 The Merienda Project Authors
+Merriweather (merriweather.woff2): Copyright 2024 The Merriweather Project Authors with Reserved Font Name "Merriweather". Merriweather-Italic[opsz,wdth,wght].ttf
+Metal Mania (metal-mania.woff2): Copyright 2012 by Open Window with Reseved Font Name "Metal Mania"
+Metamorphous (metamorphous.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Metamorphous".
+Michroma (michroma.woff2): Copyright 2011 The Michroma Project Authors
+Micro 5 (micro-5.woff2): Copyright 2023 The Soft Type Project Authors
+Milonga (milonga.woff2): Copyright 2011, Pablo Impallari Copyright 2011, Brenda Gallo Copyright 2011, Rodrigo Fuenzalida with Reserved Font Name Milonga.
+Modak (modak.woff2): Copyright 2015 Ek Type www.ektype.in
+Modern Antiqua (modern-antiqua.woff2): Copyright 2011, wmk69, with Reserved Font Names 'ModernAntiqua' and 'Modern Antiqua'. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Mohave (mohave.woff2): Copyright 2019 The Mohave Project Authors Mohave-Italic[wght].ttf
+Mona Sans (mona-sans.woff2): Copyright 2022 The Mona Sans Project Authors with Reserved Font Name "Mona" MonaSans-Italic[wdth,wght].ttf
+Monofett (monofett.woff2): Copyright 2010 The Monofett Project Authors with Reserved Font Name Monofett.
+Montagu Slab (montagu-slab.woff2): Copyright 2021 The Montagu Slab Project Authors
+MonteCarlo (montecarlo.woff2): Copyright 2011 The MonteCarlo Project Authors
+Montserrat (montserrat.woff2): Copyright 2011 The Montserrat Project Authors Montserrat-Italic[wght].ttf
+Mouse Memoirs (mouse-memoirs.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name 'Mouse Memoirs'
+Mr Dafoe (mr-dafoe.woff2): Copyright 2004 Alejandro Paul with Reserved Font Name "Mr Dafoe"
+Mr De Haviland (mr-de-haviland.woff2): Copyright 2006 Alejandro Paul with Reserved Font Name "Mr De Haviland"
+Mrs Saint Delafield (mrs-saint-delafield.woff2): Copyright 2004 Alejandro Paul with Reserved Font Name "Mrs Saint Delafield"
+Mulish (mulish.woff2): Copyright 2016 The Mulish Project Authors Mulish-Italic[wght].ttf
+MuseoModerno (museomoderno.woff2): Copyright 2020 The MuseoModerno Project Authors MuseoModerno-Italic[wght].ttf
+Mynerve (mynerve.woff2): Copyright 2022 The Mynerve Project Authors
+Mystery Quest (mystery-quest.woff2): Copyright 2012 by Font Diner, Inc DBA Sideshow with Reseved Font Name "Mystery Quest"
+Neonderthaw (neonderthaw.woff2): Copyright 2014-2021 The Neonderthaw Project Authors
+Nerko One (nerko-one.woff2): Copyright 2013 The Nerko One Project Authors
+New Amsterdam (new-amsterdam.woff2): Copyright 2024 The New Amsterdam Project Authors
+New Rocker (new-rocker.woff2): Copyright 2012, Pablo Impallari Copyright 2012, Brenda Gallo Copyright 2012, Rodrigo Fuenzalida with Reserved Font Name 'New Rocker'
+Newsreader (newsreader.woff2): Copyright 2020 The Newsreader Project Authors Newsreader-Italic[opsz,wght].ttf
+Niconne (niconne.woff2): Copyright 2011 by vernon adams with Reserved Font Name Niconne.
+Nixie One (nixie-one.woff2): Copyright 2011, Jovanny Lemonad with Reserved Font Name "Nixie"
+Nosifer (nosifer.woff2): Copyright 2011, Vernon Adams DBA Typomondo with Reserved Font Name "Nosifer"
+Notable (notable.woff2): Copyright 2018 The Notable Project Authors
+Nova Square (nova-square.woff2): Copyright 2011, wmk69 with Reserved Font Names 'NovaSquare' and 'Nova Square'. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Nunito (nunito.woff2): Copyright 2014 The Nunito Project Authors Nunito-Italic[wght].ttf
+Odibee Sans (odibee-sans.woff2): Copyright 2017 The Odibee Sans Project Authors
+Offside (offside.woff2): Copyright 2012 The Offside Project Authors with Reserved Font Name 'Offside'
+Oi (oi.woff2): Copyright 2019 The Oi Project Authors github.com/kosbarts/Oi
+Old Standard TT (old-standard-tt.woff2): Copyright 2011 The Old Standard Project Authors OldStandard-Italic.ttf
+Oleo Script (oleo-script.woff2): Copyright 2012, Soytutype with reserved fontname 'Oleo' OleoScript-Bold.ttf
+Onest (onest.woff2): Copyright 2021 The Onest Project Authors
+Oooh Baby (oooh-baby.woff2): Copyright 2004-2021 The Oooh Baby Project Authors
+Open Sans (open-sans.woff2): Copyright 2020 The Open Sans Project Authors OpenSans-Italic[wdth,wght].ttf
+Oranienbaum (oranienbaum.woff2): Copyright 2012, Oleg Pospelov Jovanny Lemonad with Reserved Font Name 'Oranienbaum'
+Orelega One (orelega-one.woff2): Copyright 2021 The Orelega One Project Authors
+Original Surfer (original-surfer.woff2): Copyright 2011 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Original Surfer"
+Outfit (outfit.woff2): Copyright 2021 The Outfit Project Authors
+Over the Rainbow (over-the-rainbow.woff2): Copyright 2010, Kimberly Geswein kimberlygeswein.com
+Overlock (overlock.woff2): Copyright 2011, Dario Manuel Muhafara with Reserved Font Name "Overlock". Overlock-Italic.ttf
+Parisienne (parisienne.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Parisienne"
+Passero One (passero-one.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Names "Passero"
+Passion One (passion-one.woff2): Copyright 2011 Fontstage with Reserved Font Name "Passion" PassionOne-Bold.ttf
+Pathway Gothic One (pathway-gothic-one.woff2): Copyright 2013 The Pathway Gothic Project Authors with Reserved Font Name 'Pathway'
+Patrick Hand (patrick-hand.woff2): Copyright 2010-2012 Patrick Wagesreiter
+Paytone One (paytone-one.woff2): Copyright 2011 The Paytone Project Authors
+Peralta (peralta.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Peralta"
+Petemoss (petemoss.woff2): Copyright 2008-2021 The Petemoss Project Authors
+Phudu (phudu.woff2): Copyright 2022 The Phudu Project Authors
+Pinyon Script (pinyon-script.woff2): Copyright 2022 The PinyonScript Project Authors
+Pirata One (pirata-one.woff2): Copyright 2012, Rodrigo Fuenzalida Nicolas Massi www.taip.com.ar / abc.taip.com.ar / with Reserved Font Name 'Pirata'
+Pixelify Sans (pixelify-sans.woff2): Copyright 2021 The Pixelify Sans Project Authors
+Plaster (plaster.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Plaster"
+Platypi (platypi.woff2): Copyright 2024 The Platypi Project Authors Platypi-Italic[wght].ttf
+Playball (playball.woff2): Copyright 2011 The Playball Project Authors
+Playfair Display SC (playfair-display-sc.woff2): Copyright 2017 The Playfair Display Project Authors with Reserved Font Name "Playfair Display". PlayfairDisplaySC-Italic.ttf
+Poetsen One (poetsen-one.woff2): Copyright 2012, Pablo Impallari and Rodrigo Fuenzalida www.rfuenzalida.com, with Reserved Font Name Poetsen.
+Poiret One (poiret-one.woff2): Copyright 2011 The Poiret One Project Authors
+Poller One (poller-one.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Names "Poller" and "Poller One".
+Pompiere (pompiere.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Pompiere".
+Poppins (poppins.woff2): Copyright 2020 The Poppins Project Authors Poppins-ThinItalic.ttf
+Prata (prata.woff2): Copyright 2011 The Prata Project Authors
+Prompt (prompt.woff2): Copyright 2015, Cadson Demak Prompt-ThinItalic.ttf
+Protest Riot (protest-riot.woff2): Copyright 2020 The Protest Project Authors
+Protest Strike (protest-strike.woff2): Copyright 2020 The Protest Project Authors
+Purple Purse (purple-purse.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Purple Purse"
+Quantico (quantico.woff2): Copyright 2011 Matthew Desmond with Reserved Font Name "Quantico" Quantico-Italic.ttf
+Quicksand (quicksand.woff2): Copyright 2019 The Quicksand Project Authors with Reserved Font Name "Quicksand"
+Qwitcher Grypen (qwitcher-grypen.woff2): Copyright 2007-2021 The Qwitcher Grypen Project Authors QwitcherGrypen-Bold.ttf
+Racing Sans One (racing-sans-one.woff2): Copyright 2012, Pablo Impallari and Rodrigo Fuenzalida www.rfuenzalida.com, with Reserved Font Name Racing Sans.
+Rajdhani (rajdhani.woff2): Copyright 2014 Indian Type Foundry Rajdhani-Regular.ttf
+Raleway (raleway.woff2): Copyright 2010 The Raleway Project Authors with Reserved Font Name "Raleway". Raleway-Italic[wght].ttf
+Rammetto One (rammetto-one.woff2): Copyright 2011 The Rammetto Project Authors with Reserved Font Name Rammetto.
+Ranchers (ranchers.woff2): Copyright 2012, Pablo Impallari Brenda Gallo. with Reserved Font Name Ranchers.
+Red Hat Display (red-hat-display.woff2): Copyright 2024 The Red Hat Project Authors RedHatDisplay-Italic[wght].ttf
+Reenie Beanie (reenie-beanie.woff2): Copyright 2010 Typeco All rights reserved.
+Revalia (revalia.woff2): Copyright 2011, Johan Kallas Copyright 2011, Mihkel Virkus with Reserved Font Name Revalia.
+Ribeye Marrow (ribeye-marrow.woff2): Copyright 2011 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Ribeye Marrow"
+Risque (risque.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Risque"
+Roboto (roboto.woff2): Copyright 2011 The Roboto Project Authors Roboto-Italic[wdth,wght].ttf
+Roboto Condensed (roboto-condensed.woff2): Copyright 2011 Google Inc. All Rights Reserved. RobotoCondensed-Italic[wght].ttf
+Rokkitt (rokkitt.woff2): Copyright 2016 The Rokkit Project Authors Rokkitt-Italic[wght].ttf
+Rouge Script (rouge-script.woff2): Copyright 2011 Typesenses with Reserved Font Name "Rouge Script"
+Rowdies (rowdies.woff2): Copyright 2018 The Rowdies Project Authors Rowdies-Regular.ttf
+Rozha One (rozha-one.woff2): Copyright 2014 Indian Type Foundry
+Rubik (rubik.woff2): Copyright 2015 The Rubik Project Authors Rubik-Italic[wght].ttf
+Rufina (rufina.woff2): Copyright 2011-2012, Martin Sommaruga with Reserved Font Name 'Rufina' Rufina-Bold.ttf
+Rum Raisin (rum-raisin.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name 'Rum Raisin'
+Ruslan Display (ruslan-display.woff2): Copyright 2011 Oleg Snarsky, Denis Masharov, Vladimir Rabdu.
+Russo One (russo-one.woff2): Copyright 2011-2012, Jovanny Lemonad with Reserved Font Name "Russo"
+Rye (rye.woff2): Copyright 2012, Sorkin Type Co with Reserved Font Name 'Rye'
+Sacramento (sacramento.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name 'Sacramento'
+Saira (saira.woff2): Copyright 2020 The Saira Project Authors Saira-Italic[wdth,wght].ttf
+Saira Extra Condensed (saira-extra-condensed.woff2): Copyright 2016 The Saira Project Authors with reserved font name "Saira". SairaExtraCondensed-ExtraLight.ttf
+Saira Stencil One (saira-stencil-one.woff2): Copyright 2019 The Saira Stencil Project Authors
+Sanchez (sanchez.woff2): Copyright 2012, LatinoType with Reserved Font Names 'Sanchez' Sanchez-Italic.ttf
+Sancreek (sancreek.woff2): Copyright 2011 by vernon adams with Reserved Font Names "Sancreek"
+Sansita Swashed (sansita-swashed.woff2): Copyright 2020 The Sansita Swashed Project Authors
+Sarpanch (sarpanch.woff2): Copyright 2014 Indian Type Foundry Sarpanch-Medium.ttf
+Savate (savate.woff2): Copyright 2024 The Savate Project Authors Savate-Italic[wght].ttf
+Science Gothic (science-gothic.woff2): Copyright © 2025 The Science Gothic Project Authors
+Secular One (secular-one.woff2): Copyright 2016 The Secular One Project Authors
+Sedgwick Ave Display (sedgwick-ave-display.woff2): Copyright 2017 The Sedgwick Ave Project Authors
+Seymour One (seymour-one.woff2): Copyright 2011 The Seymour One Project Authors
+Shadows Into Light (shadows-into-light.woff2): Copyright 2010, Kimberly Geswein kimberlygeswein.com
+Shantell Sans (shantell-sans.woff2): Copyright 2022 The Shantell Sans Project Authors ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf
+Share Tech Mono (share-tech-mono.woff2): Copyright 2012, Carrois Type Design, Ralph du Carrois www.carrois.com with Reserved Font Name 'Share'
+Shojumaru (shojumaru.woff2): Copyright 2012 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Shojumaru"
+Shrikhand (shrikhand.woff2): Copyright 2015 Jonny Pinhorn
+Sigmar One (sigmar-one.woff2): Copyright 2011 The Sigmar One Project Authors
+Silkscreen (silkscreen.woff2): Copyright 2001 The Silkscreen Project Authors Silkscreen-Bold.ttf
+Sirin Stencil (sirin-stencil.woff2): Copyright 2011, Cyreal www.cyreal.org with Reserved Font Name "Sirin" and "Sirin Stencil". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Six Caps (six-caps.woff2): Copyright 2010 by vernon adams with Reserved Font Names 'Six Caps'. All rights reserved.
+Sixtyfour (sixtyfour.woff2): Copyright 2021 The Sixtyfour Project Authors
+Skranji (skranji.woff2): Copyright 2012 by Font Diner, Inc DBA Neapolitan with Reseved Font Name "Skranji" Skranji-Bold.ttf
+Slabo 27px (slabo-27px.woff2): Copyright 2013, Tiro Typeworks Ltd www.tiro.com.
+Smooch (smooch.woff2): Copyright 2017 The Smooch Project Authors
+Smooch Sans (smooch-sans.woff2): Copyright 2016 The Smooch Sans Project Authors
+Sniglet (sniglet.woff2): Copyright 2008, Haley Fiege Copyright 2012, Brenda Gallo Copyright 2013, Pablo Impallari with no Reserved Font Name. Sniglet-ExtraBold.ttf
+Snowburst One (snowburst-one.woff2): Copyright 2011-2012, Sorkin Type Co www.sorkintype.com with Reserved Font Name 'Snowburst'
+Sofia Sans Extra Condensed (sofia-sans-extra-condensed.woff2): Copyright 2019 The Sofia Sans Project Authors SofiaSansExtraCondensed-Italic[wght].ttf
+Solitreo (solitreo.woff2): Copyright 2019 The Solitreo Project Authors
+Sonsie One (sonsie-one.woff2): Copyright 2011, Sorkin Type Co www.sorkintype.com with Reserved Font Name "Sonsie One".
+Sora (sora.woff2): Copyright 2019 The Sora Project Authors
+Sour Gummy (sour-gummy.woff2): Copyright 2018 The Sour Gummy Project Authors SourGummy-Italic[wdth,wght].ttf
+Space Grotesk (space-grotesk.woff2): Copyright 2020 The Space Grotesk Project Authors
+Space Mono (space-mono.woff2): Copyright 2016 The Space Mono Project Authors SpaceMono-Italic.ttf
+Special Gothic (special-gothic.woff2): Copyright 2023 The Special Gothic Project Authors
+Special Gothic Expanded One (special-gothic-expanded-one.woff2): Copyright 2022 The Special-Gothic Project Authors
+Spicy Rice (spicy-rice.woff2): Copyright 2011 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Spicy Rice"
+Spline Sans (spline-sans.woff2): Copyright 2021 The Spline Sans Project Authors
+Squada One (squada-one.woff2): Copyright 2011, Admix Designs with Reserved Font Name Squada.
+Sriracha (sriracha.woff2): Copyright 2015, Cadson Demak Copyright 2014, Pablo Impallari
+Staatliches (staatliches.woff2): Copyright 2018 The Staatliches Project Authors
+Stalinist One (stalinist-one.woff2): Copyright 2009-2011, Alexey Maslov, Jovanny Lemonad with Reserved Font Name 'Stalinist'
+Stardos Stencil (stardos-stencil.woff2): Copyright 2011, Vernon Adams with Reserved Font Names 'Stardos'. All rights reserved. StardosStencil-Bold.ttf
+Style Script (style-script.woff2): Copyright 2013 The Style Script Project Authors
+Suez One (suez-one.woff2): Copyright 2016 Michal Sahar. All rights reserved.
+Syne (syne.woff2): Copyright 2019 The Syne Project Authors
+Syne Tactile (syne-tactile.woff2): Copyright 2019 The Syne Project Authors
+Tac One (tac-one.woff2): Copyright 2024 The Tac One Project Authors
+Tagesschrift (tagesschrift.woff2): Copyright 2024 The Tagesschrift Project Authors
+Tangerine (tangerine.woff2): Copyright 2010 by Toshi Omagari. All rights reserved. Tangerine-Bold.ttf
+Teko (teko.woff2): Copyright 2023 The Teko Project Authors
+Tektur (tektur.woff2): Copyright 2023 The Tektur Project Authors
+Tenor Sans (tenor-sans.woff2): Copyright 2010, 2011, Denis Masharov This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at
+Texturina (texturina.woff2): Copyright 2020 The Texturina Project Authors Texturina-Italic[opsz,wght].ttf
+The Girl Next Door (the-girl-next-door.woff2): Copyright 2010, Kimberly Geswein kimberlygeswein.com
+TikTok Sans (tiktok-sans.woff2): Copyright 2024 TikTok Inc.
+Tilt Neon (tilt-neon.woff2): Copyright 2019 The Tilt Project Authors
+Tilt Prism (tilt-prism.woff2): Copyright 2019 The Tilt Project Authors
+Tilt Warp (tilt-warp.woff2): Copyright 2019 The Tilt Project Authors
+Tiny5 (tiny5.woff2): Copyright 2022-2024 The Tiny5 Project Authors
+Titan One (titan-one.woff2): Copyright 2011 Rodrigo Fuenzalida with Reserved Font Name "Titan One"
+Titillium Web (titillium-web.woff2): Copyright 2009-2011 by Accademia di Belle Arti di Urbino and students of MA course of Visual design. Some rights reserved. TitilliumWeb-ExtraLightItalic.ttf
+Tomorrow (tomorrow.woff2): Copyright 2019 The Tomorrow Project Authors Tomorrow-ThinItalic.ttf
+Tourney (tourney.woff2): Copyright 2020 The Tourney Project Authors Tourney-Italic[wdth,wght].ttf
+Trade Winds (trade-winds.woff2): Copyright 2011 by Font Diner, Inc DBA Sideshow with Reserved Font Name "Trade Winds"
+Trispace (trispace.woff2): Copyright 2020 The Trispace Project Authors
+Truculenta (truculenta.woff2): Copyright 2020 The Truculenta Project Authors
+Tulpen One (tulpen-one.woff2): Copyright 2011, Naima Ben Ayed with Reserved Font Names "Tulpen" and "Tulpen One".
+Turret Road (turret-road.woff2): Copyright 2018 The Turret Road Project Authors TurretRoad-Light.ttf
+Twinkle Star (twinkle-star.woff2): Copyright 2003 The Twinkle Star Project Authors
+Unbounded (unbounded.woff2): Copyright 2022 The Unbounded Project Authors
+Uncial Antiqua (uncial-antiqua.woff2): Copyright 2011 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Uncial Antiqua"
+Unica One (unica-one.woff2): Copyright 2012 The Unica One Project Authors
+UnifrakturCook (unifrakturcook.woff2): Copyright 2010 j. 'mach' wust with Reserved Font Name UnifrakturCook. Copyright 2009 Peter Wiegel This Font Software is licensed under the SIL Open Font License, Version 1.1.
+Unlock (unlock.woff2): Copyright 2011 The Unlock Project Authors with Reserved Font Name 'Unlock'
+Urbanist (urbanist.woff2): Copyright 2021 The Urbanist Project Authors Urbanist-Italic[wght].ttf
+Vampiro One (vampiro-one.woff2): Copyright 2012, Sorkin Type Co www.sorkintype.com with Reserved Font Name 'Vampiro'.
+Vast Shadow (vast-shadow.woff2): Copyright 2010 by Sorkin Type Co with Reserved Font Name Vast and Vast Shadow. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at
+Victor Mono (victor-mono.woff2): Copyright 2023 The Victor Mono Project Authors VictorMono-Italic[wght].ttf
+Vidaloka (vidaloka.woff2): Copyright 2011, Cyreal www.cyreal.org with Reserved Font Name "Vidaloka".
+Vina Sans (vina-sans.woff2): Copyright 2023 The Vina Sans Project Authors
+Vollkorn (vollkorn.woff2): Copyright 2018 The Vollkorn Project Authors Vollkorn-Italic[wght].ttf
+Vujahday Script (vujahday-script.woff2): Copyright 2003 The Vujahday Script Project Authors
+Wallpoet (wallpoet.woff2): Copyright 2011 by Lars Berggren All rights reserved.
+Warnes (warnes.woff2): Copyright 2012 The Warnes Project Authors with Reserved Font Name 'Warnes'
+Wendy One (wendy-one.woff2): Copyright 2012, Alejandro Inler with Reserved Font Name 'Wendy'
+Whisper (whisper.woff2): Copyright 1993-2022 The Whisper Project Authors
+WindSong (windsong.woff2): Copyright 2013 The WindSong Project Authors WindSong-Medium.ttf
+Winky Rough (winky-rough.woff2): Copyright 2024 The Winky Rough Project Authors WinkyRough-Italic[wght].ttf
+Work Sans (work-sans.woff2): Copyright 2019 The Work Sans Project Authors WorkSans-Italic[wght].ttf
+Workbench (workbench.woff2): Copyright 2021 The Workbench Project Authors
+Xanh Mono (xanh-mono.woff2): Copyright 2020 The XanhMono Project Authors XanhMono-Italic.ttf
+Yanone Kaffeesatz (yanone-kaffeesatz.woff2): Copyright 2010 The Yanone Kaffeesatz Project Authors
+Yeseva One (yeseva-one.woff2): Copyright 2012 The Yeseva One Project Authors with Reserved Font Name "Yeseva".
+Yesteryear (yesteryear.woff2): Copyright 2011 by Brian J. Bonislawsky DBA Astigmatic AOETI with Reserved Font Name "Yesteryear"
+Young Serif (young-serif.woff2): Copyright 2023 The Young Serif Project Authors
+Yrsa (yrsa.woff2): Copyright 2015 The Yrsa-Rasa Project Authors Yrsa-Italic[wght].ttf
+Ysabeau (ysabeau.woff2): Copyright 2023 The Ysabeau Project Authors Ysabeau-Italic[wght].ttf
+Zalando Sans Expanded (zalando-sans-expanded.woff2): Copyright 2025 The Zalando Sans Expanded Project Authors ZalandoSansExpanded-Italic[wght].ttf
+Zeyada (zeyada.woff2): Copyright 2010, Kimberly Geswein kimberlygeswein.com
+Zilla Slab (zilla-slab.woff2): Copyright 2017, The Mozilla Foundation ZillaSlab-LightItalic.ttf
+Zilla Slab Highlight (zilla-slab-highlight.woff2): Copyright 2017, The Mozilla Foundation ZillaSlabHighlight-Bold.ttf
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

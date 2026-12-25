@@ -37,9 +37,10 @@
   const setDev = (v) => { dev = v; press($('dev'), v); d.querySelectorAll('[data-dev]').forEach((o) => { o.hidden = o.dataset.dev !== v || ('apkBox' in o.dataset && !apk); }); };
   $('dev').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) setDev(b.dataset.v); });
   setDev(ios ? 'ios' : /Android/.test(navigator.userAgent) ? 'and' : 'pc');
-  // the Android button appears once the newest release on GitHub really holds an APK, and always points at that file
-  fetch('https://api.github.com/repos/Piangpi1997/tongluan-web/releases/latest', { headers: { accept: 'application/vnd.github+json' } }).then((r) => (r.ok ? r.json() : null)).then((r) => {
-    const a = r && (r.assets || []).find((x) => /\.apk$/i.test(x.name) && x.state === 'uploaded' && x.browser_download_url.startsWith('https://github.com/Piangpi1997/tongluan-web/releases/download/')); if (!a) return;
+  // the Android button points at the newest release on GitHub that really holds an APK (a release may be published before its file is added)
+  fetch('https://api.github.com/repos/Piangpi1997/tongluan-web/releases?per_page=10', { headers: { accept: 'application/vnd.github+json' } }).then((r) => (r.ok ? r.json() : null)).then((list) => {
+    const file = (o) => (o.assets || []).find((x) => /\.apk$/i.test(x.name) && x.state === 'uploaded' && x.browser_download_url.startsWith('https://github.com/Piangpi1997/tongluan-web/releases/download/'));
+    const r = (Array.isArray(list) ? list : []).find((o) => !o.draft && !o.prerelease && file(o)), a = r && file(r); if (!a) return;
     apk = a; const v = (/(\d+(?:\.\d+)+)/.exec(a.name) || /(\d+(?:\.\d+)+)/.exec(r.tag_name) || [])[1];
     d.querySelectorAll('[data-apk]').forEach((b) => { b.href = a.browser_download_url; b.querySelector('small').textContent = `${v ? v + ', ' : ''}${Math.round(a.size / 1048576)} MB`; b.hidden = ios && b.classList.contains('not-ios'); }); setDev(dev);
   }).catch(() => { /* offline or busy: the browser app is still there */ });

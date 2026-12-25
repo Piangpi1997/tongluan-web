@@ -1,0 +1,1 @@
+const s=new Map;self.onmessage=o=>{const{id:e,ms:t,every:l}=o.data,a=s.get(e);a!==void 0&&(clearTimeout(a),clearInterval(a),s.delete(e)),t!==void 0&&s.set(e,l?setInterval(()=>self.postMessage(e),Math.max(1,t)):setTimeout(()=>{s.delete(e),self.postMessage(e)},t))};
