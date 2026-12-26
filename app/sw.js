@@ -1,5 +1,5 @@
 // made by build_web.mjs
-const V = 'tl-cfc9700fc031', CORE = ["./","./manifest.webmanifest","./icon.png","./assets/index-CHk78UZG.js","./assets/index-cNeq-iFJ.css"];
+const V = 'tl-ebfe1bffd2ca', CORE = ["./","./manifest.webmanifest","./icon.png","./assets/index-CmE2ed1V.js","./assets/index-QAv_9jYu.css"];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(V).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((n) => n.startsWith('tl-') && n !== V).map((n) => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
